@@ -16,7 +16,7 @@ Bilgisayar Mühendisi (Atatürk Üniversitesi, 2025) · Mobil uygulama geliştir
 | [ingilizce-ai-backend](https://github.com/1firatyildirim/ingilizce-ai-backend) | Yapay zekâ destekli İngilizce düzeltme ve sohbet API'si | Python, FastAPI, Groq |
 | [ingilizce-kelimeler](https://github.com/1firatyildirim/ingilizce-kelimeler) | İngilizce kelime öğrenme uygulaması | Flutter |
 | [siber-guvenlik-staji](https://github.com/1firatyildirim/siber-guvenlik-staji) | Stajda çalıştığım güvenlik konuları | OWASP, Frida |
-| Virtual Try-On *(gizli)* | Fotoğraftan 3D avatar ile sanal kıyafet deneme | Flutter, Python |
+| [virtual-try-on](https://github.com/1firatyildirim/virtual-try-on) *(kod gizli)* | Fotoğraftan 3D avatar ile sanal kıyafet deneme | Flutter, Python |
 | Kıyasmatik *(gizli)* | Ürün karşılaştırma ve otomatik içerik sistemi | TypeScript |
 | SCARY PRISON *(gizli)* | Unity ile geliştirilen korku oyunu | Unity, C# |
 
