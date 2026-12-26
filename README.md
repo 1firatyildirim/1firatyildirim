@@ -28,4 +28,5 @@ Bilgisayar Mühendisi (Atatürk Üniversitesi, 2025) · Mobil uygulama geliştir
 
 ## 🔗 İletişim
 
-[LinkedIn](https://www.linkedin.com/in/1firatyildirim)
+- 💼 [LinkedIn](https://www.linkedin.com/in/1firatyildirim)
+- 📧 [yldrmfrt36@gmail.com](mailto:yldrmfrt36@gmail.com)
